@@ -1,0 +1,71 @@
+RASMLAR RO‘YXATI
+
+1. index.html yonida "photos" nomli papka oching.
+2. Rasmni quyidagi nom bilan shu papkaga soling (.jpg, yuzi o‘rtada, kamida 480×480).
+3. Sahifani yangilang, rasm o‘zi chiqadi.
+
+Rasmi yo‘q qorilar:
+
+abu-bakr-ash-shatri.jpg           Abu Bakr Shotiriy
+ibrahim-al-akhdar.jpg             Ibrohim Axzar
+tawfeeq-as-sayegh.jpg             Tavfiq Soyig‘
+khalid-al-jalil.jpg               Xolid Jalil
+salah-al-budair.jpg               Saloh Budayr
+abdul-bari-ath-thubaity.jpg       Abdulboriy Subaytiy
+abdullah-al-matrood.jpg           Abdulloh Matrud
+abdullah-basfar.jpg               Abdulloh Basfar
+abdul-muhsin-al-qasim.jpg         Abdulmuhsin Qosim
+ali-jaber.jpg                     Ali Jobir
+nasser-al-qatami.jpg              Nosir Qatomiy
+hani-ar-rifai.jpg                 Honiy Rifoiy
+muhammad-ayyub.jpg                Muhammad Ayyub
+bandar-baleela.jpg                Bandar Balila
+muhammad-al-muhaisny.jpg          Muhammad Muhaysiniy
+muhammad-salih-alim-shah.jpg      Muhammad Solih Olimshoh
+adel-al-kalbani.jpg               Odil Kalboniy
+muhammad-at-tablawi.jpg           Muhammad Tablaviy
+muhammad-jibreel.jpg              Muhammad Jibril
+mustafa-ismail.jpg                Mustafo Ismoil
+islam-sobhi.jpg                   Islom Subhiy
+hatem-farid.jpg                   Hotim Farid
+idris-abkar.jpg                   Idris Abkar
+abdelmoujib-benkirane.jpg         Abdulmujib Benkiron
+fares-abbad.jpg                   Foris Abbod
+wadee-al-yamani.jpg               Vodi’ Yamaniy
+hazza-al-balushi.jpg              Hazzo’ Balushiy
+yassin-al-jazairi.jpg             Yosin Jazoiriy
+alzain-muhammad-ahmad.jpg         Zayn Muhammad Ahmad
+noreen-muhammad-siddiq.jpg        Nurin Muhammad Siddiq
+muhammad-dibirov.jpg              Muhammad Dibirov
+
+Rasmi bor qorilarni almashtirish uchun:
+
+alijon-qori.jpg                   Alijon qori
+muhammad-siddiq-al-minshawi.jpg   Muhammad Siddiq Minshoviy
+abdul-basit-abdus-samad.jpg       Abdulbosit Abdussamad
+mahmoud-khalil-al-husary.jpg      Mahmud Xalil Husoriy
+mahmoud-ali-al-banna.jpg          Mahmud Ali Banno
+yasser-ad-dussary.jpg             Yosir Dusariy
+abdurrahman-as-sudais.jpg         Abdurrahmon Sudays
+saud-ash-shuraim.jpg              Saud Shuraym
+maher-al-muaiqly.jpg              Mohir Muayqliy
+saad-al-ghamdi.jpg                Sa’d G‘omidiy
+ahmad-al-ajmi.jpg                 Ahmad Ajmiy
+muhammad-al-luhaidan.jpg          Muhammad Luhaydon
+ali-al-hudhaify.jpg               Ali Huzayfiy
+mishary-rashid-alafasy.jpg        Mishoriy Roshid Afosiy
+fahad-al-kandari.jpg              Fahd Kandariy
+ahmad-an-nufais.jpg               Ahmad Nufays
+abdullah-al-kandari.jpg           Abdulloh Kandariy
+omar-al-kazabri.jpg               Umar Qazabriy
+laayoun-el-kouchi.jpg             Al-Uyun Kushiy
+youssef-edghouch.jpg              Yusuf Edgush
+mustapha-gharbi.jpg               Mustafo G‘arbiy
+salah-bukhatir.jpg                Saloh Buxotir
+khalifa-at-tunaiji.jpg            Xalifa Tunayjiy
+abdullah-al-buraimi.jpg           Abdulloh Buraymiy
+osama-as-safi.jpg                 Usoma Sofiy
+ilhan-tok.jpg                     Ilhan Tok
+ishak-danis.jpg                   Ishoq Danish
+tayyar-altikulac.jpg              Tayyor Oltiqulach
+fatih-collak.jpg                  Fotih Cho‘llak

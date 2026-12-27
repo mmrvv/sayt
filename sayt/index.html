@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>NOOR: Qur’on o‘qish va tinglash</title>
+  <meta name="description" content="Qur’oni Karim: 60 qori tilovati, arabcha matn, o‘zbekcha, ruscha va inglizcha tarjima, duolar va o‘zbekcha kitoblar.">
+  <meta name="theme-color" content="#09170f">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NOOR">
+  <meta property="og:title" content="NOOR: Qur’on o‘qish va tinglash">
+  <meta property="og:description" content="60 qori, 114 sura, duolar va kitoblar. O‘zbekcha, русский, English.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%2309170f' d='M100 50 85 65v20H65L50 100 35 85H15V65L0 50l15-15V15h20L50 0l15 15h20v20z'/%3E%3Cpath fill='%23f2cf82' d='M58 24a27 27 0 1 0 17 38 23 23 0 0 1-17-38z'/%3E%3C/svg%3E">
+
+  <!-- Тема ставится до отрисовки, чтобы страница не мигала тёмным. -->
+  <script>
+    try {
+      if (JSON.parse(localStorage.getItem("noor-simple-theme")) === "light") {
+        document.documentElement.classList.add("light");
+      }
+    } catch (error) { /* хранилище недоступно: остаётся тёмная тема */ }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&amp;family=Forum&amp;family=Golos+Text:wght@400..700&amp;display=swap">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="duas.js" defer></script>
+  <script src="books.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <button class="skip-link" id="skipLink" type="button" data-i18n="К содержанию">Mazmunga o‘tish</button>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="#/" aria-label="NOOR">
+        <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true">
+          <path class="logo-star" d="M100 50 85.4 64.6v20.8H64.6L50 100 35.4 85.4H14.6V64.6L0 50l14.6-14.6V14.6h20.8L50 0l14.6 14.6h20.8v20.8z"/>
+          <path class="logo-moon" d="M58 24a27 27 0 1 0 17 38 23 23 0 0 1-17-38z"/>
+        </svg>
+        <span>NOOR</span>
+      </a>
+
+      <nav class="navigation" data-i18n-label="Разделы">
+        <a class="nav-link" data-nav="surahs" href="#/surahs" data-i18n="Коран">Qur’on</a>
+        <a class="nav-link" data-nav="home" href="#/" data-i18n="Чтецы">Qorilar</a>
+        <a class="nav-link" data-nav="duas" href="#/duas" data-i18n="Дуа">Duolar</a>
+        <a class="nav-link" data-nav="books" href="#/books" data-i18n="Книги">Kitoblar</a>
+        <a class="nav-link" data-nav="favorites" href="#/favorites">
+          <span data-i18n="Избранное">Tanlangan</span>
+          <span id="favoritesCount" class="count">0</span>
+        </a>
+      </nav>
+
+      <div class="languages" role="group" data-i18n-label="Язык">
+        <button type="button" data-lang="uz" lang="uz" title="O‘zbekcha">UZ</button>
+        <button type="button" data-lang="ru" lang="ru" title="Русский">RU</button>
+        <button type="button" data-lang="en" lang="en" title="English">EN</button>
+      </div>
+
+      <button id="themeButton" class="icon-button" type="button"></button>
+    </div>
+  </header>
+
+  <section class="hero" id="hero" hidden>
+    <div class="hero-light" aria-hidden="true"></div>
+    <div class="hero-lattice" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <h1 data-i18n="Слушай и читай Коран.">Qur’onni tinglang va o‘qing.</h1>
+      <p id="heroText"></p>
+
+      <div class="search hero-search">
+        <input
+          id="searchInput"
+          type="search"
+          data-i18n-label="Найти чтеца или суру"
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="quick" id="quickSurahs"></div>
+      <div id="continueSlot"></div>
+    </div>
+  </section>
+
+  <main class="container" id="content" tabindex="-1">
+    <noscript>Sayt ishlashi uchun brauzerda JavaScript’ni yoqing.</noscript>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="Аудио: mp3quran.net и way2quran.com. Переводы Корана: Мухаммад Содик Мухаммад Юсуф, Эльмир Кулиев, Saheeh International.">Audio: mp3quran.net va way2quran.com. Qur’on tarjimalari: Shayx Muhammad Sodiq Muhammad Yusuf, Elmir Kuliyev, Saheeh International.</p>
+    <p class="shortcuts" data-i18n="Клавиши: пробел ставит на паузу, ← и → перематывают на 10 секунд, P и N переключают суру, M выключает звук.">Tugmalar: probel to‘xtatadi, ← va → 10 soniyaga suradi, P va N surani almashtiradi, M ovozni o‘chiradi.</p>
+  </footer>
+
+  <aside class="player" id="player" hidden data-i18n-label="Аудиоплеер">
+    <div class="seek">
+      <span id="timeNow">0:00</span>
+      <input id="seekBar" type="range" min="0" max="1000" value="0" step="1" data-i18n-label="Перемотка">
+      <span id="timeTotal">0:00</span>
+    </div>
+
+    <div class="player-row">
+      <div class="player-info">
+        <a id="playerPhoto" class="portrait" href="#/"></a>
+        <div class="player-names">
+          <a id="playerTitle" href="#/"></a>
+          <span id="playerReciter"></span>
+        </div>
+        <button id="playerFavorite" class="icon-button heart" type="button"></button>
+      </div>
+
+      <div class="transport">
+        <button id="previousButton" class="icon-button" type="button"></button>
+        <button id="backButton" class="icon-button wide-only" type="button"></button>
+        <button id="playButton" class="play-main" type="button"></button>
+        <button id="forwardButton" class="icon-button wide-only" type="button"></button>
+        <button id="nextButton" class="icon-button" type="button"></button>
+        <button id="moreButton" class="icon-button narrow-only" type="button" aria-expanded="false" aria-controls="playerExtras"></button>
+      </div>
+
+      <div class="extras" id="playerExtras">
+        <button id="repeatButton" class="chip" type="button"></button>
+
+        <label class="chip select-chip">
+          <select id="speedSelect" data-i18n-label="Скорость">
+            <option value="0.75">0,75×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.25">1,25×</option>
+            <option value="1.5">1,5×</option>
+          </select>
+        </label>
+
+        <label class="chip select-chip">
+          <select id="sleepSelect" data-i18n-label="Таймер сна">
+            <option value="0" selected data-i18n="Без таймера">Taymersiz</option>
+            <option value="15" data-i18n="Сон через 15 мин">15 daqiqadan so‘ng</option>
+            <option value="30" data-i18n="Сон через 30 мин">30 daqiqadan so‘ng</option>
+            <option value="60" data-i18n="Сон через 60 мин">60 daqiqadan so‘ng</option>
+            <option value="end" data-i18n="Сон после суры">Sura tugagach</option>
+          </select>
+        </label>
+
+        <div class="volume">
+          <button id="muteButton" class="icon-button" type="button"></button>
+          <input id="volumeBar" type="range" min="0" max="100" value="100" data-i18n-label="Громкость">
+        </div>
+
+        <button id="closePlayer" class="icon-button" type="button"></button>
+      </div>
+    </div>
+
+    <audio id="audio" preload="none"></audio>
+  </aside>
+
+  <div id="message" class="message" role="status" hidden></div>
+</body>
+</html>
